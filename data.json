@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-27T15:51:42.185637+00:00",
+  "updated_at": "2026-11-28T14:46:45.129566+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 291
+    "total_free_models_catalog": 293
   },
   "providers": [
     {
@@ -30,22 +30,22 @@
       "free_quota": "Up to 40 RPM",
       "models": [
         {
-          "name": "z-ai/glm-5.3-flash",
-          "id": "z-ai/glm-5.3-flash",
-          "context": "1M",
+          "name": "poolside/laguna-xs-2.1",
+          "id": "poolside/laguna-xs-2.1",
+          "context": "262K",
           "rate_limit": "Up to 40 RPM",
-          "info_url": "https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/",
+          "info_url": "https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/",
           "modalities": [
             "chat",
             "text"
           ]
         },
         {
-          "name": "poolside/laguna-xs-2.1",
-          "id": "poolside/laguna-xs-2.1",
-          "context": "262K",
+          "name": "z-ai/glm-5.3-flash",
+          "id": "z-ai/glm-5.3-flash",
+          "context": "1M",
           "rate_limit": "Up to 40 RPM",
-          "info_url": "https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/",
+          "info_url": "https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/",
           "modalities": [
             "chat",
             "text"
@@ -510,6 +510,61 @@
       ]
     },
     {
+      "id": "groq",
+      "name": "Groq",
+      "tier_type": "permanent",
+      "tier_label": "Always Free",
+      "credit_model": null,
+      "base_url": "https://api.groq.com/openai/v1",
+      "signup_required": true,
+      "api_key_required": true,
+      "credit_card_required": false,
+      "verification_type": "Email only (no credit card)",
+      "docs_url": "https://console.groq.com/keys",
+      "signup_url": "https://console.groq.com/keys",
+      "total_free_models": 9,
+      "max_context": "131K",
+      "modalities": [
+        "multimodal"
+      ],
+      "free_quota": "3 RPM, 1,000 RPD, 2,000..",
+      "models": [
+        {
+          "name": "GPT-OSS Safeguard 20B",
+          "id": "openai/gpt-oss-safeguard-20b",
+          "context": "131K",
+          "rate_limit": "3 RPM, 1,000 RPD, 2,000..",
+          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
+          "name": "GPT-OSS 20B",
+          "id": "openai/gpt-oss-20b",
+          "context": "131K",
+          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
+          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-20b-2/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "id": "openai/gpt-oss-120b",
+          "context": "131K",
+          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
+          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ovhcloud-ai-endpoints",
       "name": "OVHcloud AI Endpoints",
       "tier_type": "permanent",
@@ -612,61 +667,6 @@
           "context": "256K",
           "rate_limit": "Dynamic (30 RPM)",
           "info_url": "https://freellm.net/models/agnes-ai/agnes-2.5-flash/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "groq",
-      "name": "Groq",
-      "tier_type": "permanent",
-      "tier_label": "Always Free",
-      "credit_model": null,
-      "base_url": "https://api.groq.com/openai/v1",
-      "signup_required": true,
-      "api_key_required": true,
-      "credit_card_required": false,
-      "verification_type": "Email only (no credit card)",
-      "docs_url": "https://console.groq.com/keys",
-      "signup_url": "https://console.groq.com/keys",
-      "total_free_models": 6,
-      "max_context": "131K",
-      "modalities": [
-        "multimodal"
-      ],
-      "free_quota": "-",
-      "models": [
-        {
-          "name": "meta-llama/llama-prompt-guard-2-22m",
-          "id": "meta-llama/llama-prompt-guard-2-22m",
-          "context": "8K",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-22m/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "meta-llama/llama-prompt-guard-2-86m",
-          "id": "meta-llama/llama-prompt-guard-2-86m",
-          "context": "8K",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-86m/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "qwen/qwen3.8-27b",
-          "id": "qwen/qwen3.8-27b",
-          "context": "131K",
-          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
-          "info_url": "https://freellm.net/models/groq/qwen-qwen3-8-27b/",
           "modalities": [
             "chat",
             "text"
@@ -1182,7 +1182,7 @@
       "verification_type": "Registration (Free Tier)",
       "docs_url": "https://openrouter.ai/workspaces/default/keys",
       "signup_url": "https://openrouter.ai/workspaces/default/keys",
-      "total_free_models": 20,
+      "total_free_models": 19,
       "max_context": "1M",
       "modalities": [
         "multimodal"
