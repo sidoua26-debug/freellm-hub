@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T00:45:32.217316+00:00",
+  "updated_at": "2026-12-03T05:56:33.466860+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 294
+    "total_free_models_catalog": 293
   },
   "providers": [
     {
@@ -1182,7 +1182,7 @@
       "verification_type": "Registration (Free Tier)",
       "docs_url": "https://openrouter.ai/workspaces/default/keys",
       "signup_url": "https://openrouter.ai/workspaces/default/keys",
-      "total_free_models": 20,
+      "total_free_models": 19,
       "max_context": "1M",
       "modalities": [
         "multimodal"
