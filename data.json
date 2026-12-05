@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T06:36:59.382990+00:00",
+  "updated_at": "2026-12-05T14:55:57.700014+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 296
+    "total_free_models_catalog": 298
   },
   "providers": [
     {
@@ -22,7 +22,7 @@
       "verification_type": "Phone verification",
       "docs_url": "https://build.nvidia.com/settings/api-keys",
       "signup_url": "https://build.nvidia.com/settings/api-keys",
-      "total_free_models": 82,
+      "total_free_models": 83,
       "max_context": "1M",
       "modalities": [
         "multimodal"
@@ -130,8 +130,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://dash.cloudflare.com/profile/api-tokens",
-      "signup_url": "https://dash.cloudflare.com/profile/api-tokens",
+      "docs_url": "https://go.manifest.build/cloudflare-workers-ai",
+      "signup_url": "https://go.manifest.build/cloudflare-workers-ai",
       "total_free_models": 24,
       "max_context": "256K",
       "modalities": [
@@ -243,8 +243,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://app.kilo.ai/profile",
-      "signup_url": "https://app.kilo.ai/profile",
+      "docs_url": "https://go.manifest.build/kilo-code",
+      "signup_url": "https://go.manifest.build/kilo-code",
       "total_free_models": 18,
       "max_context": "1M",
       "modalities": [
@@ -298,8 +298,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://aistudio.google.com/app/apikey",
-      "signup_url": "https://aistudio.google.com/app/apikey",
+      "docs_url": "https://go.manifest.build/google-gemini",
+      "signup_url": "https://go.manifest.build/google-gemini",
       "total_free_models": 14,
       "max_context": "1M",
       "modalities": [
@@ -353,8 +353,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://token.llm7.io",
-      "signup_url": "https://token.llm7.io",
+      "docs_url": "https://go.manifest.build/llm7-io",
+      "signup_url": "https://go.manifest.build/llm7-io",
       "total_free_models": 11,
       "max_context": "1M",
       "modalities": [
@@ -462,8 +462,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://dashboard.cohere.com/api-keys",
-      "signup_url": "https://dashboard.cohere.com/api-keys",
+      "docs_url": "https://go.manifest.build/cohere",
+      "signup_url": "https://go.manifest.build/cohere",
       "total_free_models": 10,
       "max_context": "256K",
       "modalities": [
@@ -574,8 +574,8 @@
       "api_key_required": false,
       "credit_card_required": false,
       "verification_type": "None (anonymous access available)",
-      "docs_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
-      "signup_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "docs_url": "https://go.manifest.build/ovhcloud-ai-endpoints",
+      "signup_url": "https://go.manifest.build/ovhcloud-ai-endpoints",
       "total_free_models": 8,
       "max_context": "262K",
       "modalities": [
@@ -684,8 +684,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://www.aionlabs.ai/app/api-keys/",
-      "signup_url": "https://www.aionlabs.ai/app/api-keys/",
+      "docs_url": "https://go.manifest.build/aion-labs",
+      "signup_url": "https://go.manifest.build/aion-labs",
       "total_free_models": 4,
       "max_context": "128K",
       "modalities": [
@@ -741,8 +741,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://app.gonkabroker.com/signup",
-      "signup_url": "https://app.gonkabroker.com/signup",
+      "docs_url": "https://go.manifest.build/gonka-broker",
+      "signup_url": "https://go.manifest.build/gonka-broker",
       "total_free_models": 4,
       "max_context": "400K",
       "modalities": [
@@ -1044,8 +1044,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://cloud.siliconflow.cn/account/ak",
-      "signup_url": "https://cloud.siliconflow.cn/account/ak",
+      "docs_url": "https://go.manifest.build/siliconflow",
+      "signup_url": "https://go.manifest.build/siliconflow",
       "total_free_models": 2,
       "max_context": "0",
       "modalities": [
@@ -1181,7 +1181,7 @@
       "verification_type": "Registration (Free Tier)",
       "docs_url": "https://openrouter.ai/workspaces/default/keys",
       "signup_url": "https://openrouter.ai/workspaces/default/keys",
-      "total_free_models": 22,
+      "total_free_models": 23,
       "max_context": "1M",
       "modalities": [
         "multimodal"
