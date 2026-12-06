@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-05T14:55:57.700014+00:00",
+  "updated_at": "2026-12-06T14:54:57.189785+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 298
+    "total_free_models_catalog": 294
   },
   "providers": [
     {
@@ -130,8 +130,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/cloudflare-workers-ai",
-      "signup_url": "https://go.manifest.build/cloudflare-workers-ai",
+      "docs_url": "https://dash.cloudflare.com/profile/api-tokens",
+      "signup_url": "https://dash.cloudflare.com/profile/api-tokens",
       "total_free_models": 24,
       "max_context": "256K",
       "modalities": [
@@ -177,62 +177,6 @@
       ]
     },
     {
-      "id": "opencode-zen",
-      "name": "OpenCode Zen",
-      "tier_type": "permanent",
-      "tier_label": "Always Free",
-      "credit_model": null,
-      "base_url": "https://opencode.ai/zen/v1",
-      "signup_required": true,
-      "api_key_required": true,
-      "credit_card_required": false,
-      "verification_type": "Free registration required",
-      "docs_url": "https://opencode.ai/auth",
-      "signup_url": "https://opencode.ai/auth",
-      "total_free_models": 22,
-      "max_context": "1M",
-      "modalities": [
-        "vision",
-        "reasoning"
-      ],
-      "free_quota": "-",
-      "models": [
-        {
-          "name": "Mistral Large 4",
-          "id": "mistral-large-4",
-          "context": "1M",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/opencode/mistral-large-4/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "DeepSeek V4.1 Flash",
-          "id": "deepseek-v4.1-flash",
-          "context": "1M",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/opencode/deepseek-v4.1-flash/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "space-bunny-free",
-          "id": "space-bunny-free",
-          "context": "8K",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/opencode/space-bunny-free/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        }
-      ]
-    },
-    {
       "id": "kilo-code",
       "name": "Kilo Code",
       "tier_type": "permanent",
@@ -243,8 +187,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/kilo-code",
-      "signup_url": "https://go.manifest.build/kilo-code",
+      "docs_url": "https://app.kilo.ai/profile",
+      "signup_url": "https://app.kilo.ai/profile",
       "total_free_models": 18,
       "max_context": "1M",
       "modalities": [
@@ -288,6 +232,64 @@
       ]
     },
     {
+      "id": "opencode-zen",
+      "name": "OpenCode Zen",
+      "tier_type": "permanent",
+      "tier_label": "Always Free",
+      "credit_model": null,
+      "base_url": "https://opencode.ai/zen/v1",
+      "signup_required": true,
+      "api_key_required": true,
+      "credit_card_required": false,
+      "verification_type": "Free registration required",
+      "docs_url": "https://opencode.ai/auth",
+      "signup_url": "https://opencode.ai/auth",
+      "total_free_models": 18,
+      "max_context": "4M",
+      "modalities": [
+        "chat",
+        "text",
+        "vision",
+        "reasoning"
+      ],
+      "free_quota": "See provider details",
+      "models": [
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "id": "mimo-v2.6-flash-free",
+          "context": "200K",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "id": "deepseek-v4.1-flash-free",
+          "context": "200K",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
+          "name": "Iceman Free",
+          "id": "iceman-free",
+          "context": "262K",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/iceman-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        }
+      ]
+    },
+    {
       "id": "google-gemini",
       "name": "Google Gemini",
       "tier_type": "permanent",
@@ -298,8 +300,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/google-gemini",
-      "signup_url": "https://go.manifest.build/google-gemini",
+      "docs_url": "https://aistudio.google.com/app/apikey",
+      "signup_url": "https://aistudio.google.com/app/apikey",
       "total_free_models": 14,
       "max_context": "1M",
       "modalities": [
@@ -353,8 +355,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/llm7-io",
-      "signup_url": "https://go.manifest.build/llm7-io",
+      "docs_url": "https://token.llm7.io",
+      "signup_url": "https://token.llm7.io",
       "total_free_models": 11,
       "max_context": "1M",
       "modalities": [
@@ -462,8 +464,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/cohere",
-      "signup_url": "https://go.manifest.build/cohere",
+      "docs_url": "https://dashboard.cohere.com/api-keys",
+      "signup_url": "https://dashboard.cohere.com/api-keys",
       "total_free_models": 10,
       "max_context": "256K",
       "modalities": [
@@ -574,8 +576,8 @@
       "api_key_required": false,
       "credit_card_required": false,
       "verification_type": "None (anonymous access available)",
-      "docs_url": "https://go.manifest.build/ovhcloud-ai-endpoints",
-      "signup_url": "https://go.manifest.build/ovhcloud-ai-endpoints",
+      "docs_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "signup_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "total_free_models": 8,
       "max_context": "262K",
       "modalities": [
@@ -684,8 +686,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/aion-labs",
-      "signup_url": "https://go.manifest.build/aion-labs",
+      "docs_url": "https://www.aionlabs.ai/app/api-keys/",
+      "signup_url": "https://www.aionlabs.ai/app/api-keys/",
       "total_free_models": 4,
       "max_context": "128K",
       "modalities": [
@@ -741,8 +743,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/gonka-broker",
-      "signup_url": "https://go.manifest.build/gonka-broker",
+      "docs_url": "https://app.gonkabroker.com/signup",
+      "signup_url": "https://app.gonkabroker.com/signup",
       "total_free_models": 4,
       "max_context": "400K",
       "modalities": [
@@ -902,7 +904,7 @@
       "tier_type": "permanent",
       "tier_label": "Always Free",
       "credit_model": null,
-      "base_url": "https://api.chutes.ai/v1",
+      "base_url": "https://llm.chutes.ai/v1",
       "signup_required": true,
       "api_key_required": true,
       "credit_card_required": false,
@@ -1044,8 +1046,8 @@
       "api_key_required": true,
       "credit_card_required": false,
       "verification_type": "Email only (no credit card)",
-      "docs_url": "https://go.manifest.build/siliconflow",
-      "signup_url": "https://go.manifest.build/siliconflow",
+      "docs_url": "https://cloud.siliconflow.cn/account/ak",
+      "signup_url": "https://cloud.siliconflow.cn/account/ak",
       "total_free_models": 2,
       "max_context": "0",
       "modalities": [
