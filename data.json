@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T17:28:24.172893+00:00",
+  "updated_at": "2026-12-09T19:44:30.012153+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 293
+    "total_free_models_catalog": 295
   },
   "providers": [
     {
@@ -30,6 +30,17 @@
       "free_quota": "Up to 40 RPM",
       "models": [
         {
+          "name": "moonshotai/kimi-k3.1-pro",
+          "id": "moonshotai/kimi-k3.1-pro",
+          "context": "1M",
+          "rate_limit": "Up to 40 RPM",
+          "info_url": "https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
           "name": "poolside/laguna-xs-2.1",
           "id": "poolside/laguna-xs-2.1",
           "context": "262K",
@@ -49,16 +60,6 @@
           "modalities": [
             "chat",
             "text"
-          ]
-        },
-        {
-          "name": "nvidia/nemotron-3.5-embed-1b",
-          "id": "nvidia/nemotron-3.5-embed-1b",
-          "context": "131K",
-          "rate_limit": "Up to 40 RPM",
-          "info_url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b/",
-          "modalities": [
-            "embeddings"
           ]
         }
       ]
@@ -177,6 +178,64 @@
       ]
     },
     {
+      "id": "opencode-zen",
+      "name": "OpenCode Zen",
+      "tier_type": "permanent",
+      "tier_label": "Always Free",
+      "credit_model": null,
+      "base_url": "https://opencode.ai/zen/v1",
+      "signup_required": true,
+      "api_key_required": true,
+      "credit_card_required": false,
+      "verification_type": "Free registration required",
+      "docs_url": "https://opencode.ai/auth",
+      "signup_url": "https://opencode.ai/auth",
+      "total_free_models": 19,
+      "max_context": "4M",
+      "modalities": [
+        "chat",
+        "text",
+        "vision",
+        "reasoning"
+      ],
+      "free_quota": "See provider details",
+      "models": [
+        {
+          "name": "Muse Ember 1.1 Free",
+          "id": "muse-ember-1.1-free",
+          "context": "1M",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/muse-ember-1-1-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "id": "mimo-v2.6-flash-free",
+          "context": "200K",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "id": "deepseek-v4.1-flash-free",
+          "context": "200K",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kilo-code",
       "name": "Kilo Code",
       "tier_type": "permanent",
@@ -224,64 +283,6 @@
           "context": "262K",
           "rate_limit": "200 req/hr",
           "info_url": "https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "opencode-zen",
-      "name": "OpenCode Zen",
-      "tier_type": "permanent",
-      "tier_label": "Always Free",
-      "credit_model": null,
-      "base_url": "https://opencode.ai/zen/v1",
-      "signup_required": true,
-      "api_key_required": true,
-      "credit_card_required": false,
-      "verification_type": "Free registration required",
-      "docs_url": "https://opencode.ai/auth",
-      "signup_url": "https://opencode.ai/auth",
-      "total_free_models": 18,
-      "max_context": "4M",
-      "modalities": [
-        "chat",
-        "text",
-        "vision",
-        "reasoning"
-      ],
-      "free_quota": "See provider details",
-      "models": [
-        {
-          "name": "MiMo-V2.6-Flash Free",
-          "id": "mimo-v2.6-flash-free",
-          "context": "200K",
-          "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "DeepSeek V4.1 Flash Free",
-          "id": "deepseek-v4.1-flash-free",
-          "context": "200K",
-          "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "Iceman Free",
-          "id": "iceman-free",
-          "context": "262K",
-          "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/opencode/iceman-free/",
           "modalities": [
             "chat",
             "text"
@@ -1183,7 +1184,7 @@
       "verification_type": "Registration (Free Tier)",
       "docs_url": "https://openrouter.ai/workspaces/default/keys",
       "signup_url": "https://openrouter.ai/workspaces/default/keys",
-      "total_free_models": 22,
+      "total_free_models": 23,
       "max_context": "1M",
       "modalities": [
         "multimodal"
