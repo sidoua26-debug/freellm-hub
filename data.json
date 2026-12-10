@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09T19:44:30.012153+00:00",
+  "updated_at": "2026-12-10T21:39:49.111934+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 295
+    "total_free_models_catalog": 296
   },
   "providers": [
     {
@@ -22,7 +22,7 @@
       "verification_type": "Phone verification",
       "docs_url": "https://build.nvidia.com/settings/api-keys",
       "signup_url": "https://build.nvidia.com/settings/api-keys",
-      "total_free_models": 83,
+      "total_free_models": 84,
       "max_context": "1M",
       "modalities": [
         "multimodal"
@@ -190,7 +190,7 @@
       "verification_type": "Free registration required",
       "docs_url": "https://opencode.ai/auth",
       "signup_url": "https://opencode.ai/auth",
-      "total_free_models": 19,
+      "total_free_models": 20,
       "max_context": "4M",
       "modalities": [
         "chat",
@@ -200,6 +200,17 @@
       ],
       "free_quota": "See provider details",
       "models": [
+        {
+          "name": "Flint 1.1 Free",
+          "id": "flint-v1.1-free",
+          "context": "262K",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/opencode/flint-v1-1-free/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
         {
           "name": "Muse Ember 1.1 Free",
           "id": "muse-ember-1.1-free",
@@ -217,17 +228,6 @@
           "context": "200K",
           "rate_limit": "See provider",
           "info_url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "DeepSeek V4.1 Flash Free",
-          "id": "deepseek-v4.1-flash-free",
-          "context": "200K",
-          "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/",
           "modalities": [
             "chat",
             "text"
@@ -1184,7 +1184,7 @@
       "verification_type": "Registration (Free Tier)",
       "docs_url": "https://openrouter.ai/workspaces/default/keys",
       "signup_url": "https://openrouter.ai/workspaces/default/keys",
-      "total_free_models": 23,
+      "total_free_models": 22,
       "max_context": "1M",
       "modalities": [
         "multimodal"
