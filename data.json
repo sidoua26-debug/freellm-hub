@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:39:49.111934+00:00",
+  "updated_at": "2026-12-11T22:41:04.712778+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
@@ -532,6 +532,17 @@
       "free_quota": "30 RPM, 1,000 RPD, 8,00..",
       "models": [
         {
+          "name": "GPT-OSS 120B",
+          "id": "openai/gpt-oss-120b",
+          "context": "131K",
+          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
+          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
+        {
           "name": "GPT-OSS 20B",
           "id": "openai/gpt-oss-20b",
           "context": "131K",
@@ -548,17 +559,6 @@
           "context": "131K",
           "rate_limit": "3 RPM, 1,000 RPD, 2,000..",
           "info_url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "GPT-OSS 120B",
-          "id": "openai/gpt-oss-120b",
-          "context": "131K",
-          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
-          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2/",
           "modalities": [
             "chat",
             "text"
@@ -1214,14 +1214,14 @@
           ]
         },
         {
-          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "id": "meta/muse-ember-1.1:free",
           "context": "1M",
           "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/",
+          "info_url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/",
           "modalities": [
-            "image",
-            "vision"
+            "chat",
+            "text"
           ]
         }
       ]
