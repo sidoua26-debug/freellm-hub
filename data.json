@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:41:04.712778+00:00",
+  "updated_at": "2026-12-12T21:19:04.466056+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
@@ -1192,11 +1192,11 @@
       "free_quota": "Free tier + $10 topup → 1K RPD",
       "models": [
         {
-          "name": "NVIDIA: Nemotron 3 Ultra (free)",
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "id": "meta/muse-ember-1.1:free",
           "context": "1M",
           "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/",
+          "info_url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/",
           "modalities": [
             "chat",
             "text"
@@ -1214,11 +1214,11 @@
           ]
         },
         {
-          "name": "Meta: Muse Ember 1.1 (free)",
-          "id": "meta/muse-ember-1.1:free",
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
           "context": "1M",
           "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/",
+          "info_url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/",
           "modalities": [
             "chat",
             "text"
