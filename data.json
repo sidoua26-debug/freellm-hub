@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:19:04.466056+00:00",
+  "updated_at": "2026-12-13T20:38:59.613468+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
@@ -543,22 +543,22 @@
           ]
         },
         {
-          "name": "GPT-OSS 20B",
-          "id": "openai/gpt-oss-20b",
+          "name": "GPT-OSS Safeguard 20B",
+          "id": "openai/gpt-oss-safeguard-20b",
           "context": "131K",
-          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
-          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-20b-2/",
+          "rate_limit": "3 RPM, 1,000 RPD, 2,000..",
+          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/",
           "modalities": [
             "chat",
             "text"
           ]
         },
         {
-          "name": "GPT-OSS Safeguard 20B",
-          "id": "openai/gpt-oss-safeguard-20b",
+          "name": "GPT-OSS 20B",
+          "id": "openai/gpt-oss-20b",
           "context": "131K",
-          "rate_limit": "3 RPM, 1,000 RPD, 2,000..",
-          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/",
+          "rate_limit": "30 RPM, 1,000 RPD, 8,00..",
+          "info_url": "https://freellm.net/models/groq/openai-gpt-oss-20b-2/",
           "modalities": [
             "chat",
             "text"
