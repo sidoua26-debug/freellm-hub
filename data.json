@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T01:45:22.414421+00:00",
+  "updated_at": "2026-12-16T16:30:07.250063+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 298
+    "total_free_models_catalog": 301
   },
   "providers": [
     {
@@ -22,7 +22,7 @@
       "verification_type": "Phone verification",
       "docs_url": "https://build.nvidia.com/settings/api-keys",
       "signup_url": "https://build.nvidia.com/settings/api-keys",
-      "total_free_models": 84,
+      "total_free_models": 85,
       "max_context": "1M",
       "modalities": [
         "multimodal"
@@ -133,7 +133,7 @@
       "verification_type": "Email only (no credit card)",
       "docs_url": "https://dash.cloudflare.com/profile/api-tokens",
       "signup_url": "https://dash.cloudflare.com/profile/api-tokens",
-      "total_free_models": 24,
+      "total_free_models": 25,
       "max_context": "256K",
       "modalities": [
         "chat",
@@ -144,21 +144,11 @@
       "free_quota": "-",
       "models": [
         {
-          "name": "@cf/thinkingmachines/inkling-2-small",
-          "id": "@cf/thinkingmachines/inkling-2-small",
+          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
           "context": "8K",
           "rate_limit": "-",
-          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fthinkingmachines%2Finkling-2-small/",
-          "modalities": [
-            "reasoning"
-          ]
-        },
-        {
-          "name": "@cf/zai-org/glm-5.3",
-          "id": "@cf/zai-org/glm-5.3",
-          "context": "8K",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fzai-org%2Fglm-5.3/",
+          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/",
           "modalities": [
             "chat",
             "text"
@@ -173,6 +163,16 @@
           "modalities": [
             "chat",
             "text"
+          ]
+        },
+        {
+          "name": "@cf/thinkingmachines/inkling-2-small",
+          "id": "@cf/thinkingmachines/inkling-2-small",
+          "context": "8K",
+          "rate_limit": "-",
+          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fthinkingmachines%2Finkling-2-small/",
+          "modalities": [
+            "reasoning"
           ]
         }
       ]
@@ -865,22 +865,22 @@
       "free_quota": "See provider details",
       "models": [
         {
-          "name": "Crouton Alpha",
-          "id": "perch-ai/crouton-alpha",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "id": "perch-ai/deepseek-v4.1-flash-1017",
           "context": "0",
           "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/perch-ai/perch-ai-crouton-alpha/",
+          "info_url": "https://freellm.net/models/perch-ai/perch-ai-deepseek-v4-1-flash-1017/",
           "modalities": [
             "chat",
             "text"
           ]
         },
         {
-          "name": "DeepSeek V4.1 Flash 1017",
-          "id": "perch-ai/deepseek-v4.1-flash-1017",
+          "name": "Crouton Alpha",
+          "id": "perch-ai/crouton-alpha",
           "context": "0",
           "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/perch-ai/perch-ai-deepseek-v4-1-flash-1017/",
+          "info_url": "https://freellm.net/models/perch-ai/perch-ai-crouton-alpha/",
           "modalities": [
             "chat",
             "text"
@@ -1184,24 +1184,13 @@
       "verification_type": "Registration (Free Tier)",
       "docs_url": "https://openrouter.ai/workspaces/default/keys",
       "signup_url": "https://openrouter.ai/workspaces/default/keys",
-      "total_free_models": 24,
+      "total_free_models": 25,
       "max_context": "1M",
       "modalities": [
         "multimodal"
       ],
       "free_quota": "Free tier + $10 topup → 1K RPD",
       "models": [
-        {
-          "name": "Meta: Muse Ember 1.1 (free)",
-          "id": "meta/muse-ember-1.1:free",
-          "context": "1M",
-          "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
         {
           "name": "Crouton Alpha",
           "id": "stealth/crouton-alpha",
@@ -1222,6 +1211,17 @@
           "modalities": [
             "chat",
             "text"
+          ]
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "context": "1M",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/",
+          "modalities": [
+            "image",
+            "vision"
           ]
         }
       ]
