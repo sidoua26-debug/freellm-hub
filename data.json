@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:30:07.250063+00:00",
+  "updated_at": "2026-12-17T12:06:47.687738+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
@@ -144,22 +144,22 @@
       "free_quota": "-",
       "models": [
         {
-          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
-          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
           "context": "8K",
           "rate_limit": "-",
-          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/",
+          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1017/",
           "modalities": [
             "chat",
             "text"
           ]
         },
         {
-          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
-          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
           "context": "8K",
           "rate_limit": "-",
-          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1017/",
+          "info_url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/",
           "modalities": [
             "chat",
             "text"
