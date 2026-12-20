@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T11:15:33.739615+00:00",
+  "updated_at": "2026-12-20T11:24:47.187739+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 304
+    "total_free_models_catalog": 305
   },
   "providers": [
     {
@@ -302,13 +302,24 @@
       "verification_type": "Email only (no credit card)",
       "docs_url": "https://aistudio.google.com/app/apikey",
       "signup_url": "https://aistudio.google.com/app/apikey",
-      "total_free_models": 14,
+      "total_free_models": 15,
       "max_context": "1M",
       "modalities": [
         "multimodal"
       ],
       "free_quota": "Varies by model and acc..",
       "models": [
+        {
+          "name": "Gemini Helium",
+          "id": "gemini-helium",
+          "context": "1M",
+          "rate_limit": "Varies by model and acc..",
+          "info_url": "https://freellm.net/models/google-gemini/gemini-helium/",
+          "modalities": [
+            "chat",
+            "text"
+          ]
+        },
         {
           "name": "Gemini 4 Hydrogen",
           "id": "gemini-4-hydrogen",
@@ -326,17 +337,6 @@
           "context": "1M",
           "rate_limit": "-",
           "info_url": "https://freellm.net/models/google-gemini/gemini-3-8-flash/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
-          "name": "Gemini 3.7 Flash",
-          "id": "gemini-3.7-flash",
-          "context": "1M",
-          "rate_limit": "-",
-          "info_url": "https://freellm.net/models/google-gemini/gemini-3-7-flash/",
           "modalities": [
             "chat",
             "text"
