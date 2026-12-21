@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:24:47.187739+00:00",
+  "updated_at": "2026-12-21T13:51:45.349379+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
@@ -30,22 +30,22 @@
       "free_quota": "Up to 40 RPM",
       "models": [
         {
-          "name": "poolside/laguna-xs-2.1",
-          "id": "poolside/laguna-xs-2.1",
-          "context": "262K",
+          "name": "z-ai/glm-5.3-flash",
+          "id": "z-ai/glm-5.3-flash",
+          "context": "1M",
           "rate_limit": "Up to 40 RPM",
-          "info_url": "https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/",
+          "info_url": "https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/",
           "modalities": [
             "chat",
             "text"
           ]
         },
         {
-          "name": "z-ai/glm-5.3-flash",
-          "id": "z-ai/glm-5.3-flash",
-          "context": "1M",
+          "name": "poolside/laguna-xs-2.1",
+          "id": "poolside/laguna-xs-2.1",
+          "context": "262K",
           "rate_limit": "Up to 40 RPM",
-          "info_url": "https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/",
+          "info_url": "https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/",
           "modalities": [
             "chat",
             "text"
@@ -192,10 +192,7 @@
       "total_free_models": 20,
       "max_context": "4M",
       "modalities": [
-        "chat",
-        "text",
-        "vision",
-        "reasoning"
+        "multimodal"
       ],
       "free_quota": "See provider details",
       "models": [
@@ -858,8 +855,7 @@
       "total_free_models": 3,
       "max_context": "0",
       "modalities": [
-        "chat",
-        "text"
+        "multimodal"
       ],
       "free_quota": "See provider details",
       "models": [
@@ -1142,7 +1138,8 @@
       "modalities": [
         "chat",
         "text",
-        "vision"
+        "vision",
+        "reasoning"
       ],
       "free_quota": "See provider details",
       "models": [
@@ -1202,17 +1199,6 @@
           ]
         },
         {
-          "name": "NVIDIA: Nemotron 3 Ultra (free)",
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "context": "1M",
-          "rate_limit": "See provider",
-          "info_url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/",
-          "modalities": [
-            "chat",
-            "text"
-          ]
-        },
-        {
           "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "context": "1M",
@@ -1221,6 +1207,17 @@
           "modalities": [
             "image",
             "vision"
+          ]
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "context": "1M",
+          "rate_limit": "See provider",
+          "info_url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/",
+          "modalities": [
+            "chat",
+            "text"
           ]
         }
       ]
