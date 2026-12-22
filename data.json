@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T13:51:45.349379+00:00",
+  "updated_at": "2026-12-22T13:13:27.815387+00:00",
   "source_repo": "open-free-llm-api/awesome-freellm-apis",
   "stats": {
     "total_providers": 23,
     "permanent_free_providers": 22,
     "renewable_providers": 1,
     "total_featured_models": 63,
-    "total_free_models_catalog": 305
+    "total_free_models_catalog": 303
   },
   "providers": [
     {
@@ -22,7 +22,7 @@
       "verification_type": "Phone verification",
       "docs_url": "https://build.nvidia.com/settings/api-keys",
       "signup_url": "https://build.nvidia.com/settings/api-keys",
-      "total_free_models": 85,
+      "total_free_models": 83,
       "max_context": "1M",
       "modalities": [
         "multimodal"
@@ -52,14 +52,13 @@
           ]
         },
         {
-          "name": "moonshotai/kimi-k2.6",
-          "id": "moonshotai/kimi-k2.6",
-          "context": "262K",
+          "name": "nvidia/nemotron-3.5-embed-8b",
+          "id": "nvidia/nemotron-3.5-embed-8b",
+          "context": "131K",
           "rate_limit": "Up to 40 RPM",
-          "info_url": "https://freellm.net/models/nvidia-nim/moonshotai-kimi-k2-6/",
+          "info_url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/",
           "modalities": [
-            "chat",
-            "text"
+            "embeddings"
           ]
         }
       ]
